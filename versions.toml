@@ -1,0 +1,8 @@
+[ecosystem]
+version = "0.1.0"
+[libraries]
+qui = "0.1.0"
+qui-components = "0.1.0"
+qui-charts = "0.1.0"
+[compatibility]
+status = "proposed; no packages published"

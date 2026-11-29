@@ -1,0 +1,11 @@
+name: compatibility
+on: [push, pull_request]
+jobs:
+  foundation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - run: git submodule status --recursive
+      - run: echo "compatibility: scaffolding only; runtime, browser, GPU, visual regression, compatibility or release validation is pending implementation/hardware."

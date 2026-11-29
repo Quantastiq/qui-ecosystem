@@ -1,0 +1,9 @@
+[submodule "qui"]
+	path = qui
+	url = https://github.com/Quantastiq/qui.git
+[submodule "qui-components"]
+	path = qui-components
+	url = https://github.com/Quantastiq/qui-components.git
+[submodule "qui-charts"]
+	path = qui-charts
+	url = https://github.com/Quantastiq/qui-charts.git
