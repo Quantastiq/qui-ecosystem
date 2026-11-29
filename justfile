@@ -8,6 +8,8 @@ status:
     git status --short --branch; for d in qui qui-components qui-charts; do echo "== $d =="; git -C "$d" status --short --branch; done
 
 sync:
+    @test -z "$(git status --porcelain)" || { echo "Master has changes; refusing sync"; exit 1; }
+    @for d in qui qui-components qui-charts; do test -z "$(git -C "$d" status --porcelain)" || { echo "$d has changes; refusing sync"; exit 1; }; done
     @git submodule update --init --recursive
 
 verify-submodules:
